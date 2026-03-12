@@ -33,7 +33,8 @@ To avoid Claude Code prompting for permission on every CLI call, add a permissio
 {
   "permissions": {
     "allow": [
-      "Bash(python3 */scripts/plane *)"
+      "Bash(python3 */plane-claude-code/scripts/plane *)",
+      "Bash(python3 */plane-claude-code/scripts/plane)"
     ]
   }
 }
