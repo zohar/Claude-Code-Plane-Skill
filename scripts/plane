@@ -541,7 +541,7 @@ def cmd_comments_add(args):
     payload = {
         "comment_html": f"<p>{html_escape(args.body)}</p>",
     }
-    data = api("POST", f"/workspaces/{WORKSPACE}/projects/{args.project}/work-items/{args.issue}/activities/", payload)
+    data = api("POST", f"/workspaces/{WORKSPACE}/projects/{args.project}/work-items/{args.issue}/comments/", payload)
     print(green("✓ Comment added"))
     if data and args.format == "json":
         print(json.dumps(data, indent=2))
